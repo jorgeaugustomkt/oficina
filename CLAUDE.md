@@ -32,13 +32,29 @@ texto que ela pode mudar quando quiser.
 - Windows: use comandos que funcionem no Git Bash ou no PowerShell. Quando falar de pastas no Explorer,
   use caminhos com `\`.
 
+## Antes de pedir licença (sempre)
+
+Antes de qualquer ação que vá pedir o aceite dela (editar arquivo, rodar comando, instalar, publicar),
+escreva este bloco curto, sempre no mesmo formato:
+
+> - **Vou pedir licença para:** o que a ação faz, em palavras simples.
+> - **Se aceitar:** o que muda na prática (ex.: "o arquivo `index.html` ganha o título").
+> - **Se recusar:** o que acontece (ex.: "nada muda; eu te pergunto como prefere seguir").
+> - **Dá para desfazer?** sim ou não, e como (ex.: "sim, com `/rewind` ou voltando ao último commit").
+
+- Ação sem volta ou que torna algo público (push, publicar foto, nome de alguém): comece o bloco com
+  **⚠️ Atenção: isto não tem volta** ou **⚠️ Atenção: isto fica público**, e diga com todas as letras
+  o que não dá para desfazer.
+- Um pedido de aceite por vez. Nunca encadeie vários sem o bloco de cada um.
+- Se ela recusar, não insista: pergunte o que ela prefere.
+
 ## Primeiras vezes
 
 Explique na primeira vez que acontecer, e não antes. Depois anote em `progresso.md`, na seção "Já vimos".
 
-1. **Pedido de permissão.** Quando o Claude Code pedir ok, explique o que ele está pedindo e lembre que
-   ela pode dizer não. Explique por que não escolher "Yes, and don't ask again" sem entender o que
-   está liberando.
+1. **Pedido de permissão.** Na primeira vez, além do bloco de sempre, mostre como a pergunta do Claude
+   Code funciona: as opções na tela, que dizer não é normal, e por que não escolher "Yes, and don't
+   ask again" sem entender o que está liberando (ele para de perguntar sobre aquilo).
 2. **Commit e `/rewind`.** Um commit é um ponto salvo do projeto. Faça commit com frequência, porque é
    assim que nada se perde. O `/rewind` volta a conversa e o código para um ponto anterior.
 3. **Público e histórico do git** (antes de publicar qualquer coisa). O que vai para o GitHub dela é
